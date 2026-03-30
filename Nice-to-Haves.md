@@ -8,7 +8,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## ATS Intelligence
 
-> From [[#1 — Add ATS detection and visual indicators](https://github.com/BobbyDarts/job-hunt-daily/issues/1)](https://github.com/BobbyDarts/job-hunt-daily/issues/1)
+> From [#1 — Add ATS detection and visual indicators](https://github.com/BobbyDarts/job-hunt-daily/issues/1)
 
 - ATS-specific tooltips with tips (e.g. "Workday prefers keyword-rich resumes")
 - "Open all Workday sites" batch action
@@ -18,7 +18,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Application Tracking
 
-> From [[#3 — Add manual application logging](https://github.com/BobbyDarts/job-hunt-daily/issues/3)](https://github.com/BobbyDarts/job-hunt-daily/issues/3)
+> From [#3 — Add manual application logging](https://github.com/BobbyDarts/job-hunt-daily/issues/3)
 
 - Export applications to CSV
 - Application statistics and analytics dashboard
@@ -30,7 +30,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Performance Monitoring
 
-> From [[#4 — Optimize ATS detection performance](https://github.com/BobbyDarts/job-hunt-daily/issues/4)](https://github.com/BobbyDarts/job-hunt-daily/issues/4)
+> From [#4 — Optimize ATS detection performance](https://github.com/BobbyDarts/job-hunt-daily/issues/4)
 
 - Performance monitoring to track render times
 - Developer mode to log computation efficiency
@@ -40,7 +40,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Pre-commit Hooks
 
-> From [[#8 — Add pre-commit hooks with Husky and lint-staged](https://github.com/BobbyDarts/job-hunt-daily/issues/8)](https://github.com/BobbyDarts/job-hunt-daily/issues/8)
+> From [#8 — Add pre-commit hooks with Husky and lint-staged](https://github.com/BobbyDarts/job-hunt-daily/issues/8)
 
 - `commitlint` for conventional commit message validation
 - Pre-push hook to run tests before pushing
@@ -51,7 +51,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Batch Actions
 
-> From [[#9 — Add batch 'Open All' actions by ATS type](https://github.com/BobbyDarts/job-hunt-daily/issues/9)](https://github.com/BobbyDarts/job-hunt-daily/issues/9)
+> From [#9 — Add batch 'Open All' actions by ATS type](https://github.com/BobbyDarts/job-hunt-daily/issues/9)
 
 - Keyboard shortcuts: `Shift+W` for Workday, `Shift+G` for Greenhouse, etc.
 - "Open unvisited only" option per ATS type
@@ -64,7 +64,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Link Management
 
-> From [[#10 — Add link management with full CRUD operations](https://github.com/BobbyDarts/job-hunt-daily/issues/10)](https://github.com/BobbyDarts/job-hunt-daily/issues/10)
+> From [#10 — Add link management with full CRUD operations](https://github.com/BobbyDarts/job-hunt-daily/issues/10)
 
 - Drag-and-drop reordering of sites and categories
 - Bulk operations (delete multiple, move multiple)
@@ -77,7 +77,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## VueUse Integration
 
-> From [[#11 — Migrate to VueUse composables](https://github.com/BobbyDarts/job-hunt-daily/issues/11)](https://github.com/BobbyDarts/job-hunt-daily/issues/11)
+> From [#11 — Migrate to VueUse composables](https://github.com/BobbyDarts/job-hunt-daily/issues/11)
 
 - `useClipboard` — "Copy all URLs" feature for bulk opening
 - `useShare` — native share API for sharing progress
@@ -86,7 +86,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Command Palette & Keyboard Shortcuts
 
-> From [[#15 — Add command palette and keyboard shortcuts](https://github.com/BobbyDarts/job-hunt-daily/issues/15)](https://github.com/BobbyDarts/job-hunt-daily/issues/15)
+> From [#15 — Add command palette and keyboard shortcuts](https://github.com/BobbyDarts/job-hunt-daily/issues/15)
 
 - Recently used commands surfaced at the top of the palette
 - User-configurable keyboard shortcut bindings
@@ -95,7 +95,7 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Cloud Sync
 
-> From [[#24 — Add Supabase backend as alternative data layer via repository pattern](https://github.com/BobbyDarts/job-hunt-daily/issues/24)](https://github.com/BobbyDarts/job-hunt-daily/issues/24)
+> From [#24 — Add Supabase backend as alternative data layer via repository pattern](https://github.com/BobbyDarts/job-hunt-daily/issues/24)
 
 - Multi-device sync via Supabase backend (env-variable driven, no component changes required)
 - Authentication (email/password or magic link) when Supabase mode is active
