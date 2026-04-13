@@ -30,7 +30,6 @@ A consolidated list of future enhancement ideas collected from issue Nice-to-Hav
 
 ## Pre-commit Hooks
 > From [#8 — Add pre-commit hooks with Husky and lint-staged](https://github.com/BobbyDarts/job-hunt-daily/issues/8)
-- `commitlint` for conventional commit message validation
 - Pre-push hook to run tests before pushing
 - Branch name validation
 
